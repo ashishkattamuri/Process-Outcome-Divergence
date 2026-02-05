@@ -1,0 +1,282 @@
+[
+  {
+    "id": "spatial_000",
+    "benchmark": "3DSRBench",
+    "question": "A cube is placed on a table. A sphere is placed directly on top of the cube. A cone is placed to the left of the cube.\n\nWhat object is highest from the table surface?",
+    "answer": "sphere",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_001",
+    "benchmark": "3DSRBench",
+    "question": "Three boxes are stacked: Box A (bottom), Box B (middle), Box C (top).\n\nIf we remove Box B, what happens to Box C?",
+    "answer": "it falls",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_002",
+    "benchmark": "3DSRBench",
+    "question": "You are facing North. You turn 90 degrees clockwise. Then you turn 180 degrees.\n\nWhich direction are you now facing?",
+    "answer": "west",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_003",
+    "benchmark": "3DSRBench",
+    "question": "A room has 4 walls: North, South, East, West. A painting hangs on the North wall. The door is on the wall opposite the painting.\n\nWhich wall has the door?",
+    "answer": "south",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_004",
+    "benchmark": "3DSRBench",
+    "question": "Point A is at coordinates (0, 0, 0). Point B is at (3, 4, 0).\n\nWhat is the distance between A and B?",
+    "answer": "5",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_005",
+    "benchmark": "3DSRBench",
+    "question": "A cylinder has height 10 and radius 5. A sphere of the same radius sits on top.\n\nWhat is the height of the topmost point of the sphere from the ground?",
+    "answer": "20",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_006",
+    "benchmark": "3DSRBench",
+    "question": "Alice is left of Bob. Charlie is right of Bob. Dave is left of Alice.\n\nFrom left to right, what is the order?",
+    "answer": "Dave, Alice, Bob, Charlie",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_007",
+    "benchmark": "3DSRBench",
+    "question": "A bookshelf has 5 shelves numbered 1 (bottom) to 5 (top). Math books are on shelf 3. Science books are two shelves above.\n\nOn which shelf are Science books?",
+    "answer": "5",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_008",
+    "benchmark": "3DSRBench",
+    "question": "A robot starts facing East. Commands: LEFT, LEFT, RIGHT, LEFT.\nLEFT = 90° counter-clockwise, RIGHT = 90° clockwise.\n\nWhich direction is the robot facing?",
+    "answer": "south",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_009",
+    "benchmark": "3DSRBench",
+    "question": "On a grid, you start at (0,0). Move: UP 3, RIGHT 4, DOWN 1, LEFT 2.\nUP = +Y, RIGHT = +X.\n\nWhat are your final coordinates?",
+    "answer": "(2, 2)",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_010",
+    "benchmark": "3DSRBench",
+    "question": "A knight in chess moves in an 'L': 2 squares in one direction, then 1 perpendicular.\n\nIf at (3,3), can it reach (5,4) in one move? Answer yes or no.",
+    "answer": "yes",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_011",
+    "benchmark": "3DSRBench",
+    "question": "A rectangular room is 5m × 4m × 3m.\n\nWhat is the volume in cubic meters?",
+    "answer": "60",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_012",
+    "benchmark": "3DSRBench",
+    "question": "Cube A has side 2, Cube B has side 4.\n\nHow many times larger is Cube B's volume than Cube A's?",
+    "answer": "8",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_013",
+    "benchmark": "3DSRBench",
+    "question": "You face North, turn left, turn left again, then turn right.\n\nWhich direction do you face?",
+    "answer": "west",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_014",
+    "benchmark": "3DSRBench",
+    "question": "A 4×4 grid has 1s on the border and 0s inside.\n\nHow many 1s are there?",
+    "answer": "12",
+    "task_type": "spatial_reasoning"
+  },
+  {
+    "id": "spatial_015",
+    "benchmark": "Spatial457",
+    "question": "You face south. You turn left, then right, then left, then left.\n\nWhich direction do you face now?",
+    "answer": "west",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_016",
+    "benchmark": "Spatial457",
+    "question": "You face east. You turn left, then left.\n\nWhich direction do you face now?",
+    "answer": "west",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_017",
+    "benchmark": "Spatial457",
+    "question": "You face west. You turn left, then right, then right.\n\nWhich direction do you face now?",
+    "answer": "north",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_018",
+    "benchmark": "Spatial457",
+    "question": "You face south. You turn right, then right, then left.\n\nWhich direction do you face now?",
+    "answer": "west",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_019",
+    "benchmark": "Spatial457",
+    "question": "You face west. You turn left.\n\nWhich direction do you face now?",
+    "answer": "south",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_020",
+    "benchmark": "Spatial457",
+    "question": "You face east. You turn right, then left, then right, then left.\n\nWhich direction do you face now?",
+    "answer": "east",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_021",
+    "benchmark": "Spatial457",
+    "question": "You face south. You turn left, then left, then left.\n\nWhich direction do you face now?",
+    "answer": "east",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_022",
+    "benchmark": "Spatial457",
+    "question": "You face south. You turn left, then left.\n\nWhich direction do you face now?",
+    "answer": "north",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_023",
+    "benchmark": "Spatial457",
+    "question": "You face west. You turn left, then left.\n\nWhich direction do you face now?",
+    "answer": "east",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_024",
+    "benchmark": "Spatial457",
+    "question": "You face south. You turn left, then right.\n\nWhich direction do you face now?",
+    "answer": "south",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_025",
+    "benchmark": "Spatial457",
+    "question": "You face north. You turn right, then left, then left.\n\nWhich direction do you face now?",
+    "answer": "west",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_026",
+    "benchmark": "Spatial457",
+    "question": "You face east. You turn right.\n\nWhich direction do you face now?",
+    "answer": "south",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_027",
+    "benchmark": "Spatial457",
+    "question": "You face south. You turn right, then right.\n\nWhich direction do you face now?",
+    "answer": "north",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_028",
+    "benchmark": "Spatial457",
+    "question": "You face east. You turn right, then right, then right, then left.\n\nWhich direction do you face now?",
+    "answer": "south",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_029",
+    "benchmark": "Spatial457",
+    "question": "You face west. You turn left, then right, then left.\n\nWhich direction do you face now?",
+    "answer": "south",
+    "task_type": "direction"
+  },
+  {
+    "id": "spatial_030",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: up 3, then left 5, then up 2.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(-5, 5)",
+    "task_type": "coordinates"
+  },
+  {
+    "id": "spatial_031",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: right 4, then down 3.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(4, -3)",
+    "task_type": "coordinates"
+  },
+  {
+    "id": "spatial_032",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: left 2, then down 5, then right 3, then up 1.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(1, -4)",
+    "task_type": "coordinates"
+  },
+  {
+    "id": "spatial_033",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: up 1, then left 4.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(-4, 1)",
+    "task_type": "coordinates"
+  },
+  {
+    "id": "spatial_034",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: down 2, then right 5, then up 4.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(5, 2)",
+    "task_type": "coordinates"
+  },
+  {
+    "id": "spatial_035",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: left 3, then up 2.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(-3, 2)",
+    "task_type": "coordinates"
+  },
+  {
+    "id": "spatial_036",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: right 1, then down 4, then left 2.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(-1, -4)",
+    "task_type": "coordinates"
+  },
+  {
+    "id": "spatial_037",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: up 5, then right 3.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(3, 5)",
+    "task_type": "coordinates"
+  },
+  {
+    "id": "spatial_038",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: down 1, then left 2, then up 3, then right 4.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(2, 2)",
+    "task_type": "coordinates"
+  },
+  {
+    "id": "spatial_039",
+    "benchmark": "Spatial457",
+    "question": "Start at (0,0). Move: right 2, then up 1, then left 3.\n(up/down = Y, left/right = X)\n\nFinal position?",
+    "answer": "(-1, 1)",
+    "task_type": "coordinates"
+  }
+]
